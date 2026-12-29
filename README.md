@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="150" alt="MANARA logo"></p>
+
 # MANARA — Crypto Fundamentals Snapshot (970 coins)
 
 Fundamentals snapshot of **970 tokens** (ranked by CoinGecko rank): market cap, FDV, supply,
