@@ -2,6 +2,7 @@
 
 Daily-style fundamentals snapshot of **970 tokens** (ranked by CoinGecko rank): market cap, FDV,
 supply, float share, 24h volume, annualised protocol fees and the **α** coefficient (share of fees that
+**Kaggle mirror:** https://www.kaggle.com/datasets/fxcrypto24555/crypto-fundamentals-daily
 accrue to holders), as used in the BSC-style valuation model `V = α × F × M`.
 
 Snapshot date: **2026-12-18**.
