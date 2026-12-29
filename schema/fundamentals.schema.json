@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Berlin0167/crypto-fundamentals-daily/schema/fundamentals.schema.json",
+  "title": "Crypto fundamentals snapshot row",
+  "description": "One token: market cap, FDV, supply, float, fees and alpha (holder share of fees).",
+  "type": "object",
+  "required": ["coin_id", "symbol", "name", "asset_class", "mcap_usd", "fdv_usd"],
+  "properties": {
+    "coin_id": {"type": "integer"},
+    "symbol": {"type": "string"},
+    "name": {"type": "string"},
+    "cg_rank": {"type": ["integer", "null"], "description": "CoinGecko market-cap rank"},
+    "asset_class": {"type": "string", "enum": ["A", "B"], "description": "A — fee-generating, B — no fee stream"},
+    "mcap_usd": {"type": ["number", "null"]},
+    "fdv_usd": {"type": ["number", "null"]},
+    "circulating_supply": {"type": ["number", "null"]},
+    "total_supply": {"type": ["number", "null"]},
+    "max_supply": {"type": ["number", "null"]},
+    "float_share": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "volume_24h_usd": {"type": ["number", "null"]},
+    "fees_annualized": {"type": ["number", "null"], "description": "Annualised protocol fees, USD"},
+    "fees_1y": {"type": ["number", "null"]},
+    "fees_30d": {"type": ["number", "null"]},
+    "alpha": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "Share of fees accruing to holders"}
+  }
+}
